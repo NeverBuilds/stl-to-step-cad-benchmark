@@ -1,0 +1,4 @@
+*.stl binary
+*.step -text
+*.csv text eol=lf
+*.py text eol=lf

@@ -1,0 +1,35 @@
+{
+ "id": "plate_013",
+ "family": "plate",
+ "seed": 1,
+ "params": {
+  "L": 44.83556935505928,
+  "W": 61.4654971563138,
+  "T": 3.1170918028831944,
+  "holes": 6,
+  "d": 6.841000777873925,
+  "counterbore": false
+ },
+ "features": [
+  "corner r=1.57 edges=4",
+  "top-fillet r=0.653 edges=14"
+ ],
+ "rotated": false,
+ "volume": 7864.781955137711,
+ "area": 6028.646988895822,
+ "diag": 76.50591028592349,
+ "faces": 30,
+ "faces_by_type": {
+  "plane": 6,
+  "cylinder": 14,
+  "torus": 10
+ },
+ "area_by_type": {
+  "plane": 5331.540271020531,
+  "cylinder": 547.1734675443561,
+  "torus": 149.93325033093285
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 5652
+}

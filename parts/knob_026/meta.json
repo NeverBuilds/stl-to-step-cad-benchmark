@@ -1,0 +1,32 @@
+{
+ "id": "knob_026",
+ "family": "knob",
+ "seed": 1,
+ "params": {
+  "D": 56.31771826099782,
+  "H": 35.52267778257661
+ },
+ "features": [
+  "dome R=43.4",
+  "rim-fillet r=5.27 FAILED (dropped)",
+  "flutes n=10"
+ ],
+ "rotated": true,
+ "volume": 88744.78312336921,
+ "area": 13485.737695801787,
+ "diag": 98.39072046120828,
+ "faces": 36,
+ "faces_by_type": {
+  "cylinder": 12,
+  "plane": 23,
+  "sphere": 1
+ },
+ "area_by_type": {
+  "cylinder": 7862.061854988091,
+  "plane": 3320.5681155723796,
+  "sphere": 2303.107725241328
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 1959
+}

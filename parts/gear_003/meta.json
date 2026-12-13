@@ -1,0 +1,30 @@
+{
+ "id": "gear_003",
+ "family": "gear",
+ "seed": 1,
+ "params": {
+  "teeth": 13,
+  "module": 1.5532161335420618,
+  "width": 18.620473112691823,
+  "bore": 2.9679916462449123
+ },
+ "features": [],
+ "rotated": false,
+ "volume": 5206.023478866853,
+ "area": 3374.194707714329,
+ "diag": 37.66027520800207,
+ "faces": 81,
+ "faces_by_type": {
+  "plane": 28,
+  "cylinder": 27,
+  "freeform": 26
+ },
+ "area_by_type": {
+  "plane": 1204.3510652457653,
+  "cylinder": 1003.8820963576298,
+  "freeform": 1165.9615461109322
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 1340
+}

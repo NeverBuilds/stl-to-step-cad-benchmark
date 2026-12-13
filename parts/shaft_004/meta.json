@@ -1,0 +1,39 @@
+{
+ "id": "shaft_004",
+ "family": "shaft",
+ "seed": 1,
+ "params": {
+  "steps": 3,
+  "radii": [
+   9.395511584679292,
+   15.94086229457532,
+   17.831340644732265
+  ],
+  "lengths": [
+   39.59855495613111,
+   39.129197817147755,
+   30.364966139294665
+  ],
+  "length": 109.09271891257353
+ },
+ "features": [
+  "groove z=19.8",
+  "cross-hole"
+ ],
+ "rotated": true,
+ "volume": 72033.58066209721,
+ "area": 11982.378259677382,
+ "diag": 143.60745927770748,
+ "faces": 15,
+ "faces_by_type": {
+  "cylinder": 7,
+  "plane": 8
+ },
+ "area_by_type": {
+  "cylinder": 9851.211651594058,
+  "plane": 2131.166608083327
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 914
+}

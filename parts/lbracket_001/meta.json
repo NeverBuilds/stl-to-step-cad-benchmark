@@ -1,0 +1,31 @@
+{
+ "id": "lbracket_001",
+ "family": "lbracket",
+ "seed": 1,
+ "params": {
+  "L": 84.0527317238562,
+  "W": 70.94757062923267,
+  "T": 7.748255954346083,
+  "H": 52.37979376358581,
+  "hole_d": 8.499905628072769
+ },
+ "features": [
+  "inner-fillet r=2.69 edges=1"
+ ],
+ "rotated": false,
+ "volume": 67707.9014221539,
+ "area": 21616.538522985335,
+ "diag": 121.8280033800782,
+ "faces": 16,
+ "faces_by_type": {
+  "plane": 10,
+  "cylinder": 6
+ },
+ "area_by_type": {
+  "plane": 20489.143535191906,
+  "cylinder": 1127.394987793431
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 656
+}

@@ -1,0 +1,35 @@
+{
+ "id": "flange_009",
+ "family": "flange",
+ "seed": 1,
+ "params": {
+  "D": 160.84794681767468,
+  "T": 14.165644794479986,
+  "hub": 66.46680174006907,
+  "hub_h": 20.601074519702586,
+  "bore": 40.36779844919449,
+  "holes": 8,
+  "hole_d": 6.590811839818365
+ },
+ "features": [
+  "hub-root r=5.1 edges=2"
+ ],
+ "rotated": false,
+ "volume": 311042.35495001654,
+ "area": 54834.8254773671,
+ "diag": 230.11486024457264,
+ "faces": 16,
+ "faces_by_type": {
+  "plane": 3,
+  "cylinder": 11,
+  "torus": 2
+ },
+ "area_by_type": {
+  "plane": 35402.75969438665,
+  "cylinder": 16084.06003640129,
+  "torus": 3348.0057465791497
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 4970
+}

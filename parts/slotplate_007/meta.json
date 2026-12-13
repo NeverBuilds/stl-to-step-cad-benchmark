@@ -1,0 +1,30 @@
+{
+ "id": "slotplate_007",
+ "family": "slotplate",
+ "seed": 1,
+ "params": {
+  "L": 76.70020783817581,
+  "W": 46.51719601600722,
+  "T": 6.1678978959891255
+ },
+ "features": [
+  "corner r=5.8 edges=4",
+  "pocket-corner r=2.1 edges=4"
+ ],
+ "rotated": false,
+ "volume": 18738.788281891717,
+ "area": 8835.330697402474,
+ "diag": 89.91559625391768,
+ "faces": 30,
+ "faces_by_type": {
+  "plane": 17,
+  "cylinder": 13
+ },
+ "area_by_type": {
+  "plane": 8266.759765174007,
+  "cylinder": 568.5709322284662
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 752
+}

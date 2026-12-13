@@ -1,0 +1,30 @@
+{
+ "id": "standoff_018",
+ "family": "standoff",
+ "seed": 1,
+ "params": {
+  "across_flats": 29.905357113734425,
+  "H": 42.64148793166692
+ },
+ "features": [
+  "corner-cones"
+ ],
+ "rotated": false,
+ "volume": 30106.075986098924,
+ "area": 7021.116731699876,
+ "diag": 64.14708635783332,
+ "faces": 21,
+ "faces_by_type": {
+  "plane": 8,
+  "cone": 12,
+  "cylinder": 1
+ },
+ "area_by_type": {
+  "plane": 5677.285188921434,
+  "cone": 101.36571242644322,
+  "cylinder": 1242.465830351999
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 432
+}

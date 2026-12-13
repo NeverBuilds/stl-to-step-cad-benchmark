@@ -1,0 +1,38 @@
+{
+ "id": "shaft_002",
+ "family": "shaft",
+ "seed": 1,
+ "params": {
+  "steps": 3,
+  "radii": [
+   29.859518738891342,
+   12.276131970924059,
+   9.218755493901654
+  ],
+  "lengths": [
+   22.296933338422235,
+   15.07016880542514,
+   10.366570643709654
+  ],
+  "length": 47.733672787557026
+ },
+ "features": [
+  "keyway"
+ ],
+ "rotated": false,
+ "volume": 71654.56488391993,
+ "area": 11803.368667677718,
+ "diag": 97.01149653110134,
+ "faces": 12,
+ "faces_by_type": {
+  "cylinder": 3,
+  "plane": 9
+ },
+ "area_by_type": {
+  "cylinder": 5825.773394896998,
+  "plane": 5977.595272780718
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 528
+}

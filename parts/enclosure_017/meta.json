@@ -1,0 +1,31 @@
+{
+ "id": "enclosure_017",
+ "family": "enclosure",
+ "seed": 1,
+ "params": {
+  "L": 50.768705025056924,
+  "W": 50.382020879927104,
+  "H": 31.514759553424664,
+  "wall": 2.645796221711062
+ },
+ "features": [
+  "corner r=7.93 edges=4",
+  "shell t=2.65"
+ ],
+ "rotated": true,
+ "volume": 21813.217091910046,
+ "area": 17774.167747574804,
+ "diag": 81.2389492475553,
+ "faces": 35,
+ "faces_by_type": {
+  "plane": 19,
+  "cylinder": 16
+ },
+ "area_by_type": {
+  "plane": 13394.437994269263,
+  "cylinder": 4379.72975330554
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 1468
+}

@@ -1,0 +1,29 @@
+{
+ "id": "angled_004",
+ "family": "angled",
+ "seed": 1,
+ "params": {
+  "L": 59.318153957260535,
+  "W": 37.08255583340724,
+  "H": 18.970369047207598
+ },
+ "features": [
+  "cut 53.4deg",
+  "hole tilt=9.23deg",
+  "hole tilt=3.27deg"
+ ],
+ "rotated": false,
+ "volume": 3480.637925308313,
+ "area": 1949.5606019003435,
+ "diag": 42.039653109631416,
+ "faces": 5,
+ "faces_by_type": {
+  "plane": 5
+ },
+ "area_by_type": {
+  "plane": 1949.5606019003435
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 8
+}

@@ -1,0 +1,2 @@
+cadquery-ocp  # OpenCascade Python bindings (OCP); tested with OCP 8.0
+numpy

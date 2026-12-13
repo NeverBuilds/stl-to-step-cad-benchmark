@@ -1,0 +1,30 @@
+{
+ "id": "knob_017",
+ "family": "knob",
+ "seed": 1,
+ "params": {
+  "D": 44.10236795522587,
+  "H": 34.78770704927602
+ },
+ "features": [
+  "rim-fillet r=5.14 edges=2"
+ ],
+ "rotated": false,
+ "volume": 49616.615183375834,
+ "area": 7952.362253679853,
+ "diag": 75.94502807016437,
+ "faces": 7,
+ "faces_by_type": {
+  "cylinder": 2,
+  "torus": 2,
+  "plane": 3
+ },
+ "area_by_type": {
+  "cylinder": 4106.9628102425695,
+  "torus": 2049.457702909915,
+  "plane": 1795.9417405273696
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 2572
+}

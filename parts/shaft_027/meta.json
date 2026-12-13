@@ -1,0 +1,41 @@
+{
+ "id": "shaft_027",
+ "family": "shaft",
+ "seed": 1,
+ "params": {
+  "steps": 3,
+  "radii": [
+   20.38152435542432,
+   15.609677871421118,
+   12.913940262960953
+  ],
+  "lengths": [
+   44.289808047429865,
+   43.72402609814578,
+   38.57384657902949
+  ],
+  "length": 126.58768072460514
+ },
+ "features": [
+  "end-chamfer d=1.73 edges=1",
+  "groove z=107"
+ ],
+ "rotated": true,
+ "volume": 110856.3611019995,
+ "area": 15820.366068271856,
+ "diag": 150.72937081238487,
+ "faces": 12,
+ "faces_by_type": {
+  "cylinder": 5,
+  "cone": 1,
+  "plane": 6
+ },
+ "area_by_type": {
+  "cylinder": 12831.402968904302,
+  "cone": 300.8250839580166,
+  "plane": 2688.138015409538
+ },
+ "stl_chord_mm": 0.1,
+ "stl_angle_deg": 20.0,
+ "triangles": 854
+}
